@@ -74,3 +74,24 @@ It replaces chaotic Telegram messages or notebook scribbles, giving students **a
 11. Dark mode 
 
 ---
+
+## Setup Instructions
+
+To run this project locally, follow these steps:
+
+1.  **Navigate to the frontend directory:**
+    ```bash
+    cd front-end/my-app
+    ```
+
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+
+3.  **Start the development server:**
+    ```bash
+    npm run dev
+    ```
+
+    The application will typically be available at `http://localhost:5000` (or another port if 5000 is in use).
