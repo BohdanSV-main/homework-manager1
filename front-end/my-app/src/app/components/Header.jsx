@@ -59,7 +59,7 @@ export default function Header({ theme = 'light', onThemeToggle }) {
           >
             {/* Login Button - Desktop */}
             <Link 
-              href="/register"
+              href="/auth/login"
               className={`hidden md:flex items-center gap-2 px-4 py-2 text-sm rounded-lg border font-medium transition-colors ${
                 theme === 'light'
                   ? 'bg-green-500 border-green-600 hover:bg-green-600 text-white'
@@ -136,7 +136,7 @@ export default function Header({ theme = 'light', onThemeToggle }) {
                 
                 {/* Login Button - Mobile */}
                 <Link 
-                  href="/register"
+                  href="/auth/login"
                   className={`mx-4 mt-2 py-3 rounded-lg font-medium text-sm transition-colors flex items-center justify-center gap-2 ${
                     theme === 'light'
                       ? 'bg-green-500 hover:bg-green-600 text-white'
