@@ -1,9 +1,17 @@
 import FeatureCard from "./FeatureCard";
 import { Navigation, Laptop, Calendar, Instagram, Monitor, Cog } from "lucide-react";
+import { useTheme } from "../ThemeProvider";
+
 
 export default function Features() {
+    const { theme } = useTheme();
+
     return (
-        <section className="py-12 px-6">
+        <section className={`py-12 px-6 ${
+                    theme === "light"
+                        ? "bg-white border border-gray-100"
+                        : "bg-gray-900 border border-gray-900"
+                }`}>
             <h2 className="text-2xl font-bold text-center mb-2">
                 Why you should choose this fantastish workspace?
             </h2>
