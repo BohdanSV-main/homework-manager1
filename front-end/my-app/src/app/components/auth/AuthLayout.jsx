@@ -9,7 +9,7 @@ export default function AuthLayout({ children }) {
     const { theme } = useTheme();
 
     return (
-        <div className="min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+        <div className={`min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8 ${theme === "light" ? "bg-gray-100" : "bg-gray-900"}`}>
             <div className="max-w-md w-full space-y-8">
                 {/* Logo */}
                 <div className="text-center">
