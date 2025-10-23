@@ -81,10 +81,8 @@ export default function AuthForm({ mode = "login" }) {
                 });
             }
 
-            // Зберігаємо токен та користувача
             authAPI.saveAuth(response.token, response.user);
             
-            // Перенаправляємо на дашборд
             router.push("/dashboard");
         } catch (err) {
             if (err instanceof ApiError) {
@@ -129,7 +127,7 @@ export default function AuthForm({ mode = "login" }) {
 
             {/* Form */}
             <form onSubmit={handleSubmit} className="space-y-4">
-                {/* Name Field (только для регистрации) */}
+                {/* Name Field */}
                 {!isLogin && (
                     <div>
                         <label className={`block text-sm font-medium mb-2 ${
@@ -146,7 +144,7 @@ export default function AuthForm({ mode = "login" }) {
                                 name="name"
                                 value={formData.name}
                                 onChange={handleChange}
-                                placeholder="John Doe"
+                                placeholder="Mykhailo Drahan"
                                 className={inputClasses}
                                 disabled={loading}
                             />

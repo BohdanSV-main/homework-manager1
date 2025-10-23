@@ -11,11 +11,9 @@ export default function LayoutContent({ children }) {
     return (
         <>
             <Header theme={theme} onThemeToggle={toggleTheme} />
-            <main
-                className={`flex-1 ${
-                    theme === "light" ? "text-gray-900" : "text-gray-100"
-                }`}
-            >
+            <main className={`flex-1 ${
+                theme === "light" ? "text-gray-900" : "text-gray-100"
+            }`}>
                 {children}
             </main>
             <Footer theme={theme} />

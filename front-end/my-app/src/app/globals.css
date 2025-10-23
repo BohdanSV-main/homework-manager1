@@ -14,9 +14,9 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
+@media (prefers-color-scheme: light) {
   :root {
-    --background: #0a0a0a;
+
     --foreground: #ededed;
   }
 }
@@ -31,8 +31,6 @@ body {
   transition-duration: 200ms;
   transition-timing-function: ease-in-out;
 }
-
-/* Dark theme support (optional) */
 .dark {
   background-color: #1a1a1a;
   color: #ffffff;
